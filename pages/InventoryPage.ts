@@ -1,3 +1,4 @@
+
 import { Page, Locator, expect } from '@playwright/test';
 import { count } from 'node:console';
 
@@ -71,7 +72,7 @@ export class InventoryPage {
 
   async openCart() {
     // TODO: click this.cartLink
-    
+    await this.cartLink.click();
     //throw new Error('TODO: InventoryPage.openCart');
   }
 }
