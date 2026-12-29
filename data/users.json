@@ -1,0 +1,8 @@
+[
+  { "username": "standard_user",   "password": "secret_sauce", "canLogin": true,  "error": "" },
+  { "username": "locked_out_user", "password": "secret_sauce", "canLogin": false, "error": "Sorry, this user has been locked out." },
+  { "username": "standard_user",   "password": "wrong_pass",   "canLogin": false, "error": "Username and password do not match any user in this service" },
+  { "username": "",                "password": "secret_sauce", "canLogin": false, "error": "Username is required" },
+  { "username": "standard_user",   "password": "",             "canLogin": false, "error": "Password is required" }
+]
+

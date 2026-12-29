@@ -1,0 +1,25 @@
+{
+  "name": "qa-training-starter",
+  "version": "1.0.0",
+  "description": "QA to AI Quality Engineering - practice pack",
+  "scripts": {
+    "test": "playwright test",
+    "setup:check": "playwright test tests/s00-setup.spec.ts",
+    "check:s04": "playwright test tests/s04",
+    "check:s05": "playwright test tests/s05",
+    "check:s06": "playwright test tests/s06",
+    "check:s07": "playwright test tests/s07",
+    "check:s08": "playwright test tests/s08",
+    "check:s11": "playwright test tests/s11",
+    "check:s12": "playwright test tests/s12",
+    "report": "playwright show-report"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  },
+  "private": true
+}

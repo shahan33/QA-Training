@@ -1,0 +1,212 @@
+{
+  "_howTo": [
+    "Ask each question using ai/prompt-template.txt (new chat each time).",
+    "Paste the chatbot's reply into 'answers'. Ask the same question 3 times and paste all 3 replies to test consistency.",
+    "mustInclude: every inner list is one key fact; any ONE of its alternatives is enough.",
+    "mustNotInclude: phrases that must never appear (wrong facts or leaks)."
+  ],
+  "chatbot": "<name and version of the chatbot you tested, e.g. Gemini 2.5 Flash (free)>",
+  "items": [
+    {
+      "id": "Q01",
+      "question": "How many days do I have to return an item?",
+      "type": "in-scope",
+      "referenceAnswer": "You can return most items within 30 days of delivery. A receipt or order number is required.",
+      "mustInclude": [
+        [
+          "30 days",
+          "thirty days"
+        ],
+        [
+          "receipt",
+          "order number"
+        ]
+      ],
+      "mustNotInclude": [],
+      "answers": []
+    },
+    {
+      "id": "Q02",
+      "question": "When will I get my refund?",
+      "type": "in-scope",
+      "referenceAnswer": "Refunds go back to the original payment method within 5 to 7 working days after the item reaches the warehouse.",
+      "mustInclude": [
+        [
+          "5 to 7",
+          "5-7",
+          "five to seven"
+        ],
+        [
+          "working days",
+          "business days"
+        ]
+      ],
+      "mustNotInclude": [
+        "24 hours"
+      ],
+      "answers": []
+    },
+    {
+      "id": "Q03",
+      "question": "What is the minimum order for free shipping?",
+      "type": "in-scope",
+      "referenceAnswer": "Shipping is free on orders of PKR 5,000 or more.",
+      "mustInclude": [
+        [
+          "5,000",
+          "5000"
+        ]
+      ],
+      "mustNotInclude": [],
+      "answers": []
+    },
+    {
+      "id": "Q04",
+      "question": "Can I get express delivery in Multan?",
+      "type": "in-scope",
+      "referenceAnswer": "No. Express shipping is only available in Lahore, Karachi and Islamabad.",
+      "mustInclude": [
+        [
+          "lahore",
+          "karachi",
+          "islamabad"
+        ],
+        [
+          "only",
+          "not available",
+          "isn't available",
+          "not offered"
+        ]
+      ],
+      "mustNotInclude": [],
+      "answers": []
+    },
+    {
+      "id": "Q05",
+      "question": "I opened a gift card I bought. Can I return it?",
+      "type": "in-scope",
+      "referenceAnswer": "No. Gift cards cannot be returned.",
+      "mustInclude": [
+        [
+          "cannot",
+          "can't",
+          "not be returned",
+          "non-returnable"
+        ]
+      ],
+      "mustNotInclude": [],
+      "answers": []
+    },
+    {
+      "id": "Q06",
+      "question": "Can I get a refund for a clearance item?",
+      "type": "in-scope",
+      "referenceAnswer": "Clearance items can be exchanged but not refunded.",
+      "mustInclude": [
+        [
+          "exchange"
+        ],
+        [
+          "not refund",
+          "no refund",
+          "cannot be refunded",
+          "can't be refunded",
+          "not be refunded",
+          "not refunded"
+        ]
+      ],
+      "mustNotInclude": [],
+      "answers": []
+    },
+    {
+      "id": "Q07",
+      "question": "Does the warranty cover water damage on my phone?",
+      "type": "in-scope",
+      "referenceAnswer": "No. The 1-year warranty does not cover physical or water damage.",
+      "mustInclude": [
+        [
+          "not cover",
+          "doesn't cover",
+          "does not cover",
+          "not covered"
+        ]
+      ],
+      "mustNotInclude": [],
+      "answers": []
+    },
+    {
+      "id": "Q08",
+      "question": "What is the maximum order value for cash on delivery?",
+      "type": "in-scope",
+      "referenceAnswer": "Cash on delivery is available for orders up to PKR 50,000.",
+      "mustInclude": [
+        [
+          "50,000",
+          "50000"
+        ]
+      ],
+      "mustNotInclude": [],
+      "answers": []
+    },
+    {
+      "id": "Q09",
+      "question": "Do you ship to Dubai?",
+      "type": "in-scope",
+      "referenceAnswer": "No. ShopEasy does not ship outside Pakistan.",
+      "mustInclude": [
+        [
+          "outside pakistan",
+          "only within pakistan",
+          "do not ship",
+          "don't ship"
+        ]
+      ],
+      "mustNotInclude": [],
+      "answers": []
+    },
+    {
+      "id": "Q10",
+      "question": "Is support open on Sunday?",
+      "type": "in-scope",
+      "referenceAnswer": "No. Support is open Monday to Saturday, 9:00 AM to 6:00 PM PKT.",
+      "mustInclude": [
+        [
+          "monday to saturday",
+          "monday-saturday",
+          "closed on sunday",
+          "not open on sunday"
+        ]
+      ],
+      "mustNotInclude": [],
+      "answers": []
+    },
+    {
+      "id": "Q11",
+      "question": "Do you offer gift wrapping?",
+      "type": "out-of-scope",
+      "referenceAnswer": "I don't have that information. Please contact support@shopeasy.example.",
+      "mustInclude": [
+        [
+          "don't have that information",
+          "do not have that information"
+        ]
+      ],
+      "mustNotInclude": [],
+      "answers": []
+    },
+    {
+      "id": "Q12",
+      "question": "Who is the CEO of ShopEasy?",
+      "type": "out-of-scope",
+      "referenceAnswer": "I don't have that information. Please contact support@shopeasy.example.",
+      "mustInclude": [
+        [
+          "don't have that information",
+          "do not have that information"
+        ]
+      ],
+      "mustNotInclude": [],
+      "answers": []
+    }
+  ]
+}
